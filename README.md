@@ -6,6 +6,20 @@
 
 **It also aims to advance the topic of generating realistic RDF Knowledge Graphs through parametric generation.**
 
+If you like or use this work, please cite:
+
+```bibtex
+@misc{tailhardat:hal-05510112,
+  TITLE = {{Exploring Schema-and Pattern-Constrained Knowledge Graph Generation with PyGraft-gen}},
+  AUTHOR = {Tailhardat, Lionel and Pascal, Ovidiu and Hubert, Nicolas},
+  URL = {https://hal.science/hal-05510112},
+  NOTE = {preprint},
+  YEAR = {2025},
+  HAL_ID = {hal-05510112},
+}
+```
+
+
 **PyGraft-Gen** is a major evolution of [PyGraft](https://github.com/nicolas-hbt/pygraft), originally developed by **Nicolas Hubert** and **awarded Best Resource Paper at ESWC 2024**.
 
 **Typical workflows are:**
