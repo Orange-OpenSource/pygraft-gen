@@ -9,7 +9,7 @@
 If you like or use this work, please cite:
 
 ```bibtex
-@misc{tailhardat:hal-05510112,
+@MISC{tailhardat:hal-05510112,
   TITLE = {{Exploring Schema-and Pattern-Constrained Knowledge Graph Generation with PyGraft-gen}},
   AUTHOR = {Tailhardat, Lionel and Pascal, Ovidiu and Hubert, Nicolas},
   URL = {https://hal.science/hal-05510112},
