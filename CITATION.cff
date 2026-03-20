@@ -1,0 +1,57 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  PyGraft-gen: Generating synthetic RDFS/OWL ontologies and RDF Knowledge Graphs at scale.
+message: >-
+  If you use this software, please cite it using the metadata from this file.
+type: software
+authors:
+  - orcid: 'https://orcid.org/0000-0001-5887-899X'
+    affiliation: Orange
+    given-names: Lionel
+    family-names: Tailhardat
+  - orcid: 'https://orcid.org/0009-0001-4074-2100'
+    affiliation: Orange Research
+    given-names: Ovidiu
+    family-names: Pascal
+  - orcid: 'https://orcid.org/0000-0002-4682-422X'
+    affiliation: Zalando
+    given-names: Nicolas
+    family-names: Hubert
+repository-code: 'https://github.com/Orange-OpenSource/pygraft-gen/'
+abstract: >-
+  PyGraft-gen is a tool for generating RDFS/OWL ontologies and knowledge graphs. It helps to test AI pipelines by creating synthetic data with reliable knowledge structure and characteristic graph patterns. It also aims to advance the topic of generating realistic RDF knowledge graphs through parametric generation and subgraph matching techniques.
+keywords:
+  - linked-data
+  - semantic-web
+  - knowledge-graph
+  - graph-generation
+  - subgraph-matching
+  - ontology
+license: MIT
+version: v0.0.11
+date-released: '2026-01-23'
+preferred-citation:
+  type: article
+  authors:
+  - orcid: 'https://orcid.org/0000-0001-5887-899X'
+    affiliation: Orange
+    given-names: Lionel
+    family-names: Tailhardat
+  - orcid: 'https://orcid.org/0009-0001-4074-2100'
+    affiliation: Orange Research
+    given-names: Ovidiu
+    family-names: Pascal
+  - orcid: 'https://orcid.org/0000-0002-4682-422X'
+    affiliation: Zalando
+    given-names: Nicolas
+    family-names: Hubert
+  title: "Exploring Schema-and Pattern-Constrained Knowledge Graph Generation with PyGraft-gen"
+  year: 2025
+  url: 'https://hal.science/hal-05510112'
+  identifiers:
+    - type: other
+      value: "hal-05510112"
+      description: The HAL preprint of the paper
