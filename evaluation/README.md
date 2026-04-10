@@ -91,3 +91,27 @@ Subgraph matching:
 - Call the "evaluation goal", e.g. `make eval-vf2pp-pattern-resilience` for a specific pattern, or `make eval-vf2pp-pattern` to evaluate all patterns.
 - Analyse results in the [./out/patterns](./out/patterns) subfolder.
 
+## Evaluation results
+
+Below, we present the results of Knowledge Graph Generation Runtime and Schema-based Evaluation of PyGraft-gen v0.0.11.
+Timing and RAM usage measures stem from the execution of the methods and tools on a HP ZBook Fury 15 G8 (i7-11800H 2.30 GHz CPU, 16 GiB RAM) test machine.
+
+For more details on the experimental protocol and these metrics, we refer interested readers to the companion research paper.
+
+
+**RDFS/OWL ontologies used in our experiments:**
+
+![](../docs/diagrams/eval_ontology_characteristics.png)
+
+**Generation throughput:**
+
+![](../docs/diagrams/eval_throughput.png)
+
+**Detailed KG generation metrics:**
+
+![](../docs/diagrams/eval_generation_metrics.png)
+
+**Pattern occurrences on the NORIA-O dataset:**
+
+![](../docs/diagrams/eval_pattern_occurences_noria-o.png)
+
