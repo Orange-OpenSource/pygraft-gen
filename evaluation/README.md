@@ -22,13 +22,13 @@ For 4, it needs training. As we rely on very few example, we don't go with this 
 
 ### Patterns
 
-Patterns (use cases) for subgraph matching are implemented in the [./patterns](./patterns) subfolder.
+Patterns (use cases) for subgraph matching are implemented in the use cases subfolder (e.g., [resilience](./resilience), [topology](./topology), [unreach](./unreach)).
 We provide the three patterns depicted in the following figure. We refer to these as *resilience*, *topology*, and *unreach*.
 ![uc_full.png](../docs/assets/images/uc_full.png)
 
 #### Editing patterns
 
-Within each [./patterns](./patterns) subfolder,
+Within each use case subfolder,
 
 - Edit the `uc_diagram.drawio` file using the draw.io tool and the Chowlk notation
 - Convert the `uc_diagram.drawio` to an RDF knowledge graph using the Chowlk converter, using one of the following options:
@@ -87,7 +87,7 @@ KG2PG:
 
 Subgraph matching:
 
-- Install the NTLIB tools.
+- Install the [NTLIB](https://gitlab.com/Orange-OpenSource/network-optimization-tools/networktools) tools.
 - Call the "evaluation goal", e.g. `make eval-vf2pp-pattern-resilience` for a specific pattern, or `make eval-vf2pp-pattern` to evaluate all patterns.
 - Analyse results in the [./out/patterns](./out/patterns) subfolder.
 
